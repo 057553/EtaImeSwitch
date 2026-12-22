@@ -1,0 +1,21 @@
+!!brut.androlib.meta.MetaInfo
+apkFileName: imeswitch.apk
+compressionType: false
+doNotCompress:
+- classes.dex
+isFrameworkApk: false
+packageInfo:
+  forcedPackageId: '127'
+  renameManifestPackage: null
+sdkInfo:
+  minSdkVersion: '28'
+  targetSdkVersion: '30'
+versionInfo:
+  versionCode: '1'
+  versionName: '1.0'
+usesFramework:
+  ids:
+  - 1
+  tag: null
+unknownFiles: {}
+sharedLibrary: false
