@@ -26,12 +26,16 @@
 
 ## 安装
 
+直接下载：[EtaImeSwitch-v1.0.0.apk](https://github.com/057553/EtaImeSwitch/releases/latest/download/EtaImeSwitch-v1.0.0.apk)（版本说明见 [Releases](https://github.com/057553/EtaImeSwitch/releases)）
+
 1. 安装 `EtaImeSwitch.apk`
 2. 在 LSPosed 里启用模块，作用域勾选：`com.tencent.wetype`、`io.github.sraw.youmo`
 3. 强制停止两个输入法（或在 LSPosed 里重启这两个应用），让模块注入新进程
 4. 打开任意输入框，长按中/英键验证
 
 作用域只在 LSPosed 里改的话，个别情况下需要重启手机才生效。
+
+> Release 里的 APK 用发布专用签名，和自己 `./build.sh` 构建出来的包签名不同，两者不能互相覆盖安装，切换前需先卸载。
 
 ## 构建
 
